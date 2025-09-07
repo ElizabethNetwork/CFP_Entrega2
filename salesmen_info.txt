@@ -1,0 +1,5 @@
+CC;85791878;Juan;Ramírez
+CC;37137534;Mateo;López
+CC;98920982;Andrés;Ramírez
+CC;90297088;Laura;Gómez
+CC;75766974;Juan;Rodríguez
