@@ -125,7 +125,7 @@ public class GenerateInfoFiles {
 
 /**
  *
- * @author Eliza
+ * @author Elizabeth
  */
 
     
