@@ -1,0 +1,13 @@
+ENTREGA 2 - CFP PROYECTO
+
+PARTES FALTANTES DEL PROYECTO:
+
+1. Lectura de archivos generados por GenerateInfoFiles.java.
+2. Asociación entre vendedores, productos y ventas.
+3. Generación de reportes CSV ordenados por ventas y productos.
+4. Validación de errores en los archivos (IDs inexistentes, datos incoherentes).
+5. Implementación de archivos serializados.
+6. Documentación con Javadoc en todas las clases utilitarias.
+7. Pruebas unitarias y manejo de excepciones detallado.
+
+Estos elementos serán completados en la Entrega 3.
