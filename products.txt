@@ -1,5 +1,5 @@
-P100;Malteada;6436.0
-P101;Donas;5246.0
-P102;TortaNegra;2799.0
-P103;PanDulce;6221.0
-P104;Café;1410.0
+P100;Capuchino;8342.0
+P101;PanDulce;1680.0
+P102;Churros;5547.0
+P103;Donas;7670.0
+P104;Café;1631.0

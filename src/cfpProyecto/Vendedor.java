@@ -5,7 +5,6 @@ package cfpProyecto;
  * Incluye tipo de documento, número, nombre y apellido.
  * 
  * @author Elizabeth Graciano Vasquez
- * @version 1.0
  */
 public class Vendedor {
     private String tipoDoc;

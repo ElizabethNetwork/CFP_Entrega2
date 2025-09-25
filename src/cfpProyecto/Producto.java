@@ -5,7 +5,6 @@ package cfpProyecto;
  * Contiene su ID, nombre y precio por unidad.
  * 
  * @author Elizabeth Graciano Vasquez
- * @version 1.0
  */
 public class Producto {
     private String id;
